@@ -45,11 +45,11 @@ At the moment you have two choices when it comes to hosting a Meldii addon.
 In the Help flyout in Meldii there is a Melder Info Generator, use this to create the tags you will need to embed in your fourm thread.  
 eg.
 
-    [center][url=http://astrekassociation.com/melder.php?id=15425]
-    [img]http://astrekassociation.com/images/melder.png[/img][/url]
+    [center][url=http://goomichan.github.io/Meldii/install.html?id=15425]
+    [img]http://goomichan.github.io/Meldii/images/OneClick.png[/img][/url]
     [size=1][color=#161C1C]
-    [melder_info]version=1.0;patch=beta-1853;dlurl=15425;providertype=FirefallForums[/melder_info]
-    [/color][/size][/center]`
+    [melder_info]version=1.0;patch=prod-1933;dlurl=15425;providertype=FirefallForums[/melder_info]
+    [/color][/size][/center]
 
 When you embed this in your forum post you will get a One click install button as well as the tags Meldii need to check if there is a new version out.  
 That mean that each time you release an update you will need to edit or replace these tags with new ones.
